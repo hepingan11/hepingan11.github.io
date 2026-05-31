@@ -4,6 +4,33 @@
   
     
     <entry>
+      <title>Guiwuli-DigitalEmployee product develop logs.多数字员工协作与自然语言编排</title>
+      <link href="/2026/05/31/Guiwuli-DigitalEmployee-product-develop-logs-%E5%A4%9A%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5%E5%8D%8F%E4%BD%9C%E4%B8%8E%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E7%BC%96%E6%8E%92/"/>
+      <url>/2026/05/31/Guiwuli-DigitalEmployee-product-develop-logs-%E5%A4%9A%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5%E5%8D%8F%E4%BD%9C%E4%B8%8E%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E7%BC%96%E6%8E%92/</url>
+      
+        <content type="html"><![CDATA[<p><strong>我们要解决什么样的痛点？</strong></p><ul><li>数字员工不再是一次用完就不知道下次该做什么的小白</li><li>在遇到比较重要的节点操作时，由我们人为选择下一步操作</li><li>不是单个workflow，执行固定的操作，在这里workflow将和mcp一样</li><li>可以在一个可视化页面优化员工的提示词和命令</li><li>集成聊天&#x2F;沟通软件，随时指挥和监控您的数字员工；目前先拿telegram下手</li><li>与现有热门生态集成，让工作流搭建不再陌生；目前仅支持Dify；Codex、Claude Code、Coze、n8n、openclaw、herms agent等正在路上</li><li>每个员工有单独的”大脑知识库“，不会忘记我之前干了什么</li><li>有一个”CEO“的角色才统计每个员工的日志</li><li>每个数字员工之间能在一个”群”里互相沟通，不再单枪匹马作战，知道每个人能做什么</li></ul><p><strong>目前plan develop的职业：</strong></p><ul><li>programmer-程序员</li><li>operator-运营</li><li>customer_support-客服</li><li>product_manager-产品经理</li><li>CEO</li></ul><p><img src="https://img2-hepinan.oss-cn-beijing.aliyuncs.com/picgo/20260531034751.png"></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 项目日志 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> Agent </tag>
+            
+            <tag> DevelopLogs </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>绝密教程---ChatGPT Plus账号无限供应+sub2api中转站搭建+Ip-sentinel节点加固，下一个天才程序员就是你</title>
       <link href="/2026/05/21/%E7%BB%9D%E5%AF%86%E6%95%99%E7%A8%8B-ChatGPT-Plus%E8%B4%A6%E5%8F%B7%E6%97%A0%E9%99%90%E4%BE%9B%E5%BA%94%EF%BC%8C%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A9%E6%89%8D%E7%A8%8B%E5%BA%8F%E5%91%98%E5%B0%B1%E6%98%AF%E4%BD%A0/"/>
       <url>/2026/05/21/%E7%BB%9D%E5%AF%86%E6%95%99%E7%A8%8B-ChatGPT-Plus%E8%B4%A6%E5%8F%B7%E6%97%A0%E9%99%90%E4%BE%9B%E5%BA%94%EF%BC%8C%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A9%E6%89%8D%E7%A8%8B%E5%BA%8F%E5%91%98%E5%B0%B1%E6%98%AF%E4%BD%A0/</url>
